@@ -4,6 +4,7 @@ import LoadingSpinner from '@/components/LoadingSpinner';
 import CompaniesList from '@/components/MainContent/CompaniesList';
 import ReadmePanel from '@/components/ReadmePanel';
 import PageContainer from '@/components/PageContainer';
+import UnderConstruction from '@/components/UnderConstruction/UnderConstruction';
 import { useRouter } from 'next/navigation';
 import { CompanyProps } from '@/types/index.type';
 import { useEffect, useState } from 'react';
@@ -78,6 +79,7 @@ export default function CompanyPage() {
     <PageContainer>
       <LoadingSpinner show={isLoading} />
       <CompanyNavbar />
+      <UnderConstruction />
       <div
         dir="rtl"
         className="flex h-screen w-full flex-row justify-between gap-2.5 overflow-y-auto"
